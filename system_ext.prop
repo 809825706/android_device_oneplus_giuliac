@@ -1,2 +1,5 @@
 # IFAA
 sys.oplus.ifaa.model=ONEPLUS-R23851
+
+# Media
+media.settings.xml=/odm/etc/camera/media_profiles.xml
